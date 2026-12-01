@@ -1,1 +1,16 @@
-{}
+{
+  "6667.TWO": {
+    "entry_date": "2026-12-01",
+    "entry_price": 263.0,
+    "quantity_shares": 380,
+    "量能倍數": 3.6,
+    "last_checked": "2026-12-01"
+  },
+  "2610.TW": {
+    "entry_date": "2026-12-01",
+    "entry_price": 22.75,
+    "quantity_shares": 4395,
+    "量能倍數": 2.36,
+    "last_checked": "2026-12-01"
+  }
+}
