@@ -4,13 +4,55 @@
     "entry_price": 263.0,
     "quantity_shares": 380,
     "量能倍數": 3.6,
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   "2610.TW": {
     "entry_date": "2026-12-01",
     "entry_price": 22.75,
     "quantity_shares": 4395,
     "量能倍數": 2.36,
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
+  },
+  "8109.TWO": {
+    "entry_date": "2026-12-04",
+    "entry_price": 122.5,
+    "quantity_shares": 816,
+    "量能倍數": 3.93,
+    "last_checked": "2026-12-04"
+  },
+  "1760.TW": {
+    "entry_date": "2026-12-04",
+    "entry_price": 44.7,
+    "quantity_shares": 2237,
+    "量能倍數": 2.73,
+    "last_checked": "2026-12-04"
+  },
+  "7799.TW": {
+    "entry_date": "2026-12-04",
+    "entry_price": 454.5,
+    "quantity_shares": 220,
+    "量能倍數": 2.07,
+    "last_checked": "2026-12-04"
+  },
+  "2461.TW": {
+    "entry_date": "2026-12-04",
+    "entry_price": 16.85,
+    "quantity_shares": 5934,
+    "量能倍數": 1.77,
+    "last_checked": "2026-12-04"
+  },
+  "1708.TW": {
+    "entry_date": "2026-12-04",
+    "entry_price": 49.2,
+    "quantity_shares": 2032,
+    "量能倍數": 1.75,
+    "last_checked": "2026-12-04"
+  },
+  "2353.TW": {
+    "entry_date": "2026-12-04",
+    "entry_price": 29.0,
+    "quantity_shares": 3448,
+    "量能倍數": 1.71,
+    "last_checked": "2026-12-04"
   }
 }
