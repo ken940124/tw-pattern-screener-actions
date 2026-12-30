@@ -1,1 +1,23 @@
-{}
+{
+  "3323.TWO": {
+    "entry_date": "2026-12-30",
+    "entry_price": 23.45,
+    "quantity_shares": 4264,
+    "量能倍數": 5.32,
+    "last_checked": "2026-12-30"
+  },
+  "6412.TW": {
+    "entry_date": "2026-12-30",
+    "entry_price": 56.0,
+    "quantity_shares": 1785,
+    "量能倍數": 2.14,
+    "last_checked": "2026-12-30"
+  },
+  "6509.TWO": {
+    "entry_date": "2026-12-30",
+    "entry_price": 43.25,
+    "quantity_shares": 2312,
+    "量能倍數": 1.9,
+    "last_checked": "2026-12-30"
+  }
+}
